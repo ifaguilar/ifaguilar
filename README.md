@@ -2,9 +2,9 @@
 
 ## About
 
-I'm Isaac, a full‑stack software engineer from Tegucigalpa, Honduras, with over three years of experience. I like building features end to end: designing the interface in Figma, writing the React frontend and the API behind it, and shipping them.
+I'm Isaac, a full‑stack software engineer from Tegucigalpa, Honduras, with over three years of experience.
 
-I care about how products look and feel, and I like fixing hard production bugs and making deploys boring. Lately, much of my work involves AI: building LLM pipelines and tool-calling agents, and choosing models by measuring, not guessing.
+I build features end to end: designing the interface in Figma, writing the React frontend with the API behind it, then shipping them. I care about how products look and feel, enjoy fixing hard production bugs and like making deploys boring.
 
 ## Tech stack
 
