@@ -6,8 +6,6 @@ I'm Isaac, a full‑stack software engineer from Tegucigalpa, Honduras, with ove
 
 I care about how products look and feel, and I like fixing hard production bugs and making deploys boring. Lately, much of my work involves AI: building LLM pipelines and tool-calling agents, and choosing models by measuring, not guessing.
 
-**Now:** building Hooked and Resume Builder, and looking for a remote full‑stack role, especially on a team making AI-powered products.
-
 ## Tech stack
 
 ### Frontend
