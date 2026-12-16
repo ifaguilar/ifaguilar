@@ -1,115 +1,35 @@
-<div align="center">
+<a href="https://isaacaguilar.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/github-banner-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/github-banner-light.png" alt="Full‑Stack Software Engineer. Designing, building and shipping web products."></picture></a>
 
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1692134230/ifaguilar/banner-dark.png">
-    <img alt="Banner" src="https://res.cloudinary.com/ifaguilar/image/upload/v1692134230/ifaguilar/banner-light.png">
-</picture>
+## About
 
-<br>
+I'm Isaac, a full‑stack software engineer from Tegucigalpa, Honduras, with over three years of experience. I like building features end to end: designing the interface in Figma, writing the React frontend and the API behind it, and shipping them.
 
-### About Me
+I care about how products look and feel, and I like fixing hard production bugs and making deploys boring. Lately, much of my work involves AI: building LLM pipelines and tool-calling agents, and choosing models by measuring, not guessing.
 
-Passionate Full Stack developer dedicated to building amazing web experiences, using modern technologies. Specializing in JavaScript, the MERN stack (MongoDB, Express, React, Node.js), and Next.js, I'm committed to creating elegant solutions that captivate both aesthetically and functionally.
+**Now:** building Hooked and Resume Builder, and looking for a remote full‑stack role, especially on a team making AI-powered products.
 
-<br>
+## Tech stack
 
-### Front-end
+### Frontend
 
-<div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
-    <!-- HTML -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1684368455/ifaguilar/html-dark.png">
-        <img alt="HTML" src="https://res.cloudinary.com/ifaguilar/image/upload/v1684368455/ifaguilar/html-light.png">
-    </picture>
-    <!-- CSS -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1684368455/ifaguilar/css-dark.png">
-        <img alt="CSS" src="https://res.cloudinary.com/ifaguilar/image/upload/v1684368455/ifaguilar/css-light.png">
-    </picture>
-    <!-- JavaScript -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1684368456/ifaguilar/javascript-dark.png">
-        <img alt="JavaScript" src="https://res.cloudinary.com/ifaguilar/image/upload/v1684368456/ifaguilar/javascript-light.png">
-    </picture>
-    <!-- Tailwind CSS -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1684368457/ifaguilar/tailwindcss-dark.png">
-        <img alt="Tailwind CSS" src="https://res.cloudinary.com/ifaguilar/image/upload/v1684368457/ifaguilar/tailwindcss-light.png">
-    </picture>
-    <!-- React -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1684368457/ifaguilar/react-dark.png">
-        <img alt="React" src="https://res.cloudinary.com/ifaguilar/image/upload/v1684368457/ifaguilar/react-light.png">
-    </picture>
-    <!-- TypeScript -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1684368457/ifaguilar/typescript-dark.png">
-        <img alt="TypeScript" src="https://res.cloudinary.com/ifaguilar/image/upload/v1684368457/ifaguilar/typescript-light.png">
-    </picture>
-    <!-- Next.js -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1684368456/ifaguilar/nextjs-dark.png">
-        <img alt="Next.js" src="https://res.cloudinary.com/ifaguilar/image/upload/v1684368456/ifaguilar/nextjs-light.png">
-    </picture>
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-typescript-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-typescript-light.png" alt="TypeScript" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-tailwind-css-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-tailwind-css-light.png" alt="Tailwind CSS" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-react-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-react-light.png" alt="React" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-astro-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-astro-light.png" alt="Astro" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-vite-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-vite-light.png" alt="Vite" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-nextjs-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-nextjs-light.png" alt="Next.js" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-tanstack-start-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-tanstack-start-light.png" alt="TanStack Start" height="44"></picture>
 
-<br>
+### Backend
 
-### Back-end
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-nodejs-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-nodejs-light.png" alt="Node.js" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-express-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-express-light.png" alt="Express" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-fastify-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-fastify-light.png" alt="Fastify" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-python-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-python-light.png" alt="Python" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-fastapi-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-fastapi-light.png" alt="FastAPI" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-rest-apis-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-rest-apis-light.png" alt="REST APIs" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-websockets-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-websockets-light.png" alt="WebSockets" height="44"></picture>
 
-<div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
-    <!-- Python -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1692130913/ifaguilar/python-dark.png">
-        <img alt="Python" src="https://res.cloudinary.com/ifaguilar/image/upload/v1692130913/ifaguilar/python-light.png">
-    </picture>
-    <!-- Node.js -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1684368456/ifaguilar/nodejs-dark.png">
-        <img alt="Node.js" src="https://res.cloudinary.com/ifaguilar/image/upload/v1684368456/ifaguilar/nodejs-light.png">
-    </picture>
-    <!-- Express -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1684368455/ifaguilar/express-dark.png">
-        <img alt="Express" src="https://res.cloudinary.com/ifaguilar/image/upload/v1684368455/ifaguilar/express-light.png">
-    </picture>
-    <!-- MongoDB -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1684368456/ifaguilar/mongodb-dark.png">
-        <img alt="MongoDB" src="https://res.cloudinary.com/ifaguilar/image/upload/v1684368456/ifaguilar/mongodb-light.png">
-    </picture>
-    <!-- PostgreSQL -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1684368456/ifaguilar/postgresql-dark.png">
-        <img alt="PostgreSQL" src="https://res.cloudinary.com/ifaguilar/image/upload/v1684368456/ifaguilar/postgresql-light.png">
-    </picture>
-</div>
+### Databases
 
-<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-postgresql-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-postgresql-light.png" alt="PostgreSQL" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-mysql-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-mysql-light.png" alt="MySQL" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-mongodb-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-mongodb-light.png" alt="MongoDB" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-prisma-orm-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-prisma-orm-light.png" alt="Prisma ORM" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-drizzle-orm-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-drizzle-orm-light.png" alt="Drizzle ORM" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-sqlalchemy-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-sqlalchemy-light.png" alt="SQLAlchemy" height="44"></picture>
 
-### Tools
+### AI & LLMs
 
-<div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
-    <!-- VS Code -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1684368457/ifaguilar/vscode-dark.png">
-        <img alt="VS Code" src="https://res.cloudinary.com/ifaguilar/image/upload/v1684368457/ifaguilar/vscode-light.png">
-    </picture>
-    <!-- Terminal -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1684368457/ifaguilar/terminal-dark.png">
-        <img alt="Terminal" src="https://res.cloudinary.com/ifaguilar/image/upload/v1684368457/ifaguilar/terminal-light.png">
-    </picture>
-    <!-- Git -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1684368455/ifaguilar/git-dark.png">
-        <img alt="Git" src="https://res.cloudinary.com/ifaguilar/image/upload/v1684368455/ifaguilar/git-light.png">
-    </picture>
-    <!-- Figma -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/ifaguilar/image/upload/v1684368455/ifaguilar/figma-dark.png">
-        <img alt="Figma" src="https://res.cloudinary.com/ifaguilar/image/upload/v1684368455/ifaguilar/figma-light.png">
-    </picture>
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-openai-api-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-openai-api-light.png" alt="OpenAI API" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-anthropic-api-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-anthropic-api-light.png" alt="Anthropic API" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-gemini-api-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-gemini-api-light.png" alt="Gemini API" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-ai-agents-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-ai-agents-light.png" alt="AI agents" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-prompt-engineering-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-prompt-engineering-light.png" alt="Prompt engineering" height="44"></picture>
 
-</div>
+### Cloud & DevOps
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-aws-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-aws-light.png" alt="AWS" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-docker-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-docker-light.png" alt="Docker" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-github-actions-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-github-actions-light.png" alt="GitHub Actions" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-sentry-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-sentry-light.png" alt="Sentry" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-netlify-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-netlify-light.png" alt="Netlify" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-vercel-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-vercel-light.png" alt="Vercel" height="44"></picture>
+
+### Tools & Testing
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-git-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-git-light.png" alt="Git" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-vitest-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-vitest-light.png" alt="Vitest" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-oxc-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-oxc-light.png" alt="Oxc" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-pnpm-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-pnpm-light.png" alt="pnpm" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-claude-code-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-claude-code-light.png" alt="Claude Code" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-codex-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-codex-light.png" alt="Codex" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-figma-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-figma-light.png" alt="Figma" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-bash-dark.png"><img src="https://raw.githubusercontent.com/ifaguilar/ifaguilar/main/assets/stack-bash-light.png" alt="Bash" height="44"></picture>
